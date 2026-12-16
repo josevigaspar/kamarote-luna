@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sistema · Kamarote Luna</title><script src="/kamarote-luna/static/endereco.js"></script><link rel="stylesheet" href="/kamarote-luna/static/estilo.css"></head>
+<body class="sistema">
+<aside class="lado" aria-label="Menu do sistema">
+  <a class="lado-marca" href="/conta" title="Minha conta"><img src="/kamarote-luna/static/kamarote-luna.png" alt="" width="36" height="36"><span id="casa">Kamarote Luna</span></a>
+  <nav class="areas" id="areas" aria-label="Áreas do sistema" hidden></nav>
+  <nav class="abas" id="abas" aria-label="Seções"></nav>
+</aside>
+<button class="cortina" data-acao="menu" aria-label="Fechar menu" tabindex="-1"></button>
+<header class="cabeca">
+  <button class="icone" data-acao="menu" aria-label="Abrir ou recolher o menu" id="botaoMenu"></button>
+  <h1 id="titulo">Carregando…</h1>
+  <span class="espaco"></span>
+  <div class="busca-geral" id="busca" hidden><input type="search" id="buscaGeral" placeholder="Buscar tela, mesa, pedido…" aria-label="Buscar no sistema" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="resultados"><kbd>Ctrl K</kbd><div class="flutuante" id="resultados" role="listbox" hidden></div></div>
+  <span class="selo" id="situacaoTurno"></span>
+  <span class="relogio" aria-hidden="true"><b id="hora"></b><small id="data"></small></span>
+  <details id="alertas"><summary class="sino" aria-label="Avisos"></summary><div class="flutuante" id="listaAlertas"></div></details>
+  <details id="pessoa"><summary class="pessoa" aria-label="Minha conta e sair"><i id="iniciais"></i><span><span id="quem">…</span><small id="perfil"></small></span></summary><div class="flutuante" id="menuPessoa"></div></details>
+</header>
+<main class="conteudo"><section id="vista"><p class="vazio">Carregando…</p></section></main>
+<footer class="rodape-sistema"><span class="selo" id="sitServidor">Conectando</span><span id="sitTurno"></span><span id="sitPessoa"></span><i class="espaco"></i><span id="sitAmbiente"></span><span id="sitVersao"></span></footer>
+<dialog id="dlg"></dialog>
+<script src="/kamarote-luna/static/comum.js"></script><script src="/kamarote-luna/static/painel.js"></script><script src="/kamarote-luna/static/painel-moldura.js"></script><script src="/kamarote-luna/static/painel-salao.js"></script><script src="/kamarote-luna/static/painel-pdv.js"></script><script src="/kamarote-luna/static/painel-garcom.js"></script><script src="/kamarote-luna/static/painel-caixa.js"></script><script src="/kamarote-luna/static/painel-cozinha.js"></script><script src="/kamarote-luna/static/painel-financas.js"></script><script src="/kamarote-luna/static/painel-config.js"></script><script src="/kamarote-luna/static/painel-gestor.js"></script>
+</body></html>

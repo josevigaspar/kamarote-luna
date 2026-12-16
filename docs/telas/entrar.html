@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Entrar · Kamarote Luna</title><script src="/kamarote-luna/static/endereco.js"></script><link rel="stylesheet" href="/kamarote-luna/static/estilo.css"></head>
+<body>
+<main class="entrada">
+  <section class="entrada-marca">
+    <div class="casa entrada-casa"><a href="/" aria-label="Página inicial"><img src="/kamarote-luna/static/kamarote-luna.png" alt="" width="150" height="150"></a></div>
+    <div><strong id="lojaNome">Kamarote Luna</strong><span>Sistema de gestão do restaurante</span></div>
+    <p class="hora-grande" aria-hidden="true"><span id="relogio"></span><small id="dataHoje"></small></p>
+    <dl><dt>Servidor</dt><dd id="sitServidor">Verificando</dd><dt>Ambiente</dt><dd id="sitAmbiente"></dd><dt>Versão</dt><dd id="sitVersao"></dd></dl>
+  </section>
+  <section class="entrada-form">
+    <form id="entrar">
+      <h1>Acessar o sistema</h1>
+      <p class="sub">Entre com seu usuário e senha.</p>
+      <label>Usuário<input id="login" autocomplete="username" autocapitalize="none" spellcheck="false" required maxlength="120"><span class="dica">Clientes entram com telefone ou e-mail.</span></label>
+      <label for="senha">Senha ou PIN</label>
+      <span class="campo-senha"><input id="senha" type="password" autocomplete="current-password" required maxlength="72"><button type="button" data-ver="senha" aria-pressed="false">Mostrar</button><button type="button" id="abrirTeclado" aria-expanded="false" aria-controls="teclado">Teclado</button></span>
+      <p class="dica" id="caps" role="status" hidden>Caps Lock está ligado.</p>
+      <label class="check"><input type="checkbox" id="lembrar" checked> Lembrar meu usuário neste aparelho</label>
+      <div class="teclado" id="teclado" role="group" aria-label="Teclado numérico" hidden></div>
+      <p class="erro-form" id="erroEntrar" role="alert" hidden></p>
+      <button class="primario largo" type="submit">Entrar</button>
+      <p class="dica">Esqueceu a senha? Peça uma senha provisória à gestão.</p>
+      <div class="entrada-outros"><p class="sub">É cliente e ainda não tem conta?</p><button type="button" data-modo="criar">Criar conta de cliente</button></div>
+    </form>
+    <form id="criar" hidden>
+      <h1>Criar conta de cliente</h1>
+      <p class="sub">Acompanhe pedidos e reservas em qualquer aparelho. Na mesa, o QR funciona sem conta.</p>
+      <label>Nome<input id="cNome" autocomplete="name" required maxlength="60"></label>
+      <label>Telefone com DDD<input id="cTel" type="tel" autocomplete="tel" required placeholder="(11) 90000-0000"></label>
+      <label>E-mail (opcional)<input id="cEmail" type="email" autocomplete="email" maxlength="120"></label>
+      <label for="cSenha">Senha, com 8 caracteres ou mais</label>
+      <span class="campo-senha"><input id="cSenha" type="password" autocomplete="new-password" required minlength="8" maxlength="72"><button type="button" data-ver="cSenha" aria-pressed="false">Mostrar</button></span>
+      <p class="erro-form" id="erroCriar" role="alert" hidden></p>
+      <button class="primario largo" type="submit" style="margin-top:16px">Criar conta</button>
+      <p class="dica">Guardamos nome, telefone e e-mail para ligar seus pedidos e reservas a você. Dá para excluir a conta quando quiser.</p>
+      <div class="entrada-outros"><button type="button" data-modo="entrar">Já tenho acesso</button></div>
+    </form>
+  </section>
+</main>
+<script src="/kamarote-luna/static/comum.js"></script><script src="/kamarote-luna/static/entrar.js"></script>
+</body></html>
