@@ -1,0 +1,19 @@
+{
+  "name": "kamarote-luna",
+  "version": "0.2.0",
+  "private": true,
+  "description": "Sistema do restaurante Kamarote Luna: primeira venda da mesa 08 com pagamentos de teste.",
+  "engines": {
+    "node": ">=22.13"
+  },
+  "scripts": {
+    "start": "node --no-warnings src/server.js",
+    "ensaio": "node --no-warnings src/server.js --ensaio",
+    "test": "node --no-warnings --test --test-concurrency=1 test/primeira_venda.test.js test/etapa1.test.js test/etapa2.test.js test/etapa3.test.js test/qr.test.js test/etapa4.test.js test/etapa5.test.js test/etapa6.test.js",
+    "demonstracao": "node --no-warnings ferramentas/trazer-turno.js",
+    "pages": "node --no-warnings ferramentas/montar-pages.js",
+    "pacote": "node --no-warnings ferramentas/montar-pacote.js",
+    "restaurar": "node --no-warnings src/copias.js",
+    "copia": "node --no-warnings -e \"const {gravarCopia}=require('./src/copias');const {DatabaseSync}=require('node:sqlite');const f='dados/kamarote.db';const d=new DatabaseSync(f);console.log(gravarCopia(d,f,'manual'));d.close()\""
+  }
+}

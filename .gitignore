@@ -1,0 +1,16 @@
+# Bancos, cópias e qualquer dado real ficam só no computador.
+dados/
+*.db
+*.db-shm
+*.db-wal
+!docs/demonstracao.db
+.env
+.env.*
+*.zip
+*.log
+entrega/
+node_modules/
+.claude/
+.playwright-mcp/
+# Manual interno, com anotações e caminhos deste computador.
+COMO_USAR.md
